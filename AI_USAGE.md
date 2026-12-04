@@ -33,7 +33,7 @@
   - Added checks to prevent errors if HTML filter or shuffle elements are missing.
   - Improved the shuffle function to randomize cards evenly and reset to the first card.
 
-## Member 3: Progress Tracker (`progress_tracker.js`)
+## Lilit Bektashyan: Progress Tracker (`progress_tracker.js`)
 
 - **AI Tool Used:** ChatGPT – Used to generate and improve JavaScript code for tracking learning progress.
 
@@ -49,7 +49,18 @@
   - Fixed button text and status updates when switching cards.
   - Prevented keyboard shortcuts from interfering with typing.
 
-## Member 4: Quiz Score (`quiz_score.js`)
-* **AI Tool Used:** 
-* **Prompts That Mattered:** 
-* **What Had to Be Corrected:**
+## Manuk Simonyan: Quiz Score (`quiz_score.js`)
+
+- **AI Tool Used:** Gemini — Used to create and refine the interactive quiz module and timer logic.
+
+- **Prompts That Mattered:**
+  - Create a quiz module with multiple-choice questions.
+  - Add a 15-second timer for each question.
+  - Add an exit button to leave the quiz midway.
+  - Split the app into 4 separate JS files.
+
+- **What Had to Be Corrected:**
+  - Fixed timer issue so it stops when exiting the quiz early.
+  - Restored flashcards view properly when leaving the quiz.
+  - Removed streak and audio code to prevent console errors.
+  - Cleaned up layout styles for quiz options.
