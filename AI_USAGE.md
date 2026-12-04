@@ -34,9 +34,20 @@
   - Improved the shuffle function to randomize cards evenly and reset to the first card.
 
 ## Member 3: Progress Tracker (`progress_tracker.js`)
-* **AI Tool Used:** 
-* **Prompts That Mattered:** 
-* **What Had to Be Corrected:** 
+
+- **AI Tool Used:** ChatGPT – Used to generate and improve JavaScript code for tracking learning progress.
+
+- **Prompts That Mattered:**
+  - Create a progress bar for learned words.
+  - Add a Mark as Known button.
+  - Save learned words using LocalStorage.
+  - Add a K keyboard shortcut.
+
+- **What Had to Be Corrected:**
+  - Fixed progress percentage calculation when the vocabulary list was empty.
+  - Added checks to prevent errors when HTML elements were missing.
+  - Fixed button text and status updates when switching cards.
+  - Prevented keyboard shortcuts from interfering with typing.
 
 ## Member 4: Quiz Score (`quiz_score.js`)
 * **AI Tool Used:** 

@@ -39,10 +39,31 @@
   - Added null checks before attaching event listeners to HTML elements.
   - Implemented the Fisher-Yates shuffle and reset the active card index to zero.
 
-## Feature 3: Progress Tracker (Member 3)
-* **What was checked:** 
-* **Bugs found:** 
-* **How it was fixed:** 
+## Feature 3: Progress Tracker (Lilit Bektashyan)
+
+- **What was checked:**
+  - Progress bar functionality and percentage calculation.
+  - Progress text showing the number of learned words and total vocabulary.
+  - Mark as Known button functionality to mark and unmark words.
+  - Keyboard shortcut (K) to mark the current word as learned.
+  - LocalStorage functionality to save learned words after page refresh.
+  - Automatic progress updates when switching between flashcards.
+
+- **Bugs found:**
+  - Progress percentage calculation could cause an error if the total vocabulary count was zero.
+  - HTML elements could be missing, causing errors when updating the progress bar or button.
+  - Keyboard shortcuts could interfere with typing in input fields.
+  - The Mark as Known button state and text could become outdated when switching between cards.
+  - Learned word IDs needed to be stored and retrieved correctly.
+
+- **How it was fixed:**
+  - Added a condition to prevent division by zero when calculating progress.
+  - Added null checks before updating HTML elements.
+  - Implemented LocalStorage to save and restore learned word IDs.
+  - Added the K keyboard shortcut to mark or unmark words.
+  - Updated the button text and active class depending on the current word's learning status.
+  - Connected the Progress Tracker to the renderCard() function to update progress automatically when navigating between flashcards.
+  - Added keyboard input checks to prevent shortcuts from interfering with typing.
 
 ## Feature 4: Quiz Score (Member 4)
 * **What was checked:** 

@@ -23,9 +23,21 @@
     </header>
 
     <!-- Այստեղ ավելանում է Մոդուլ 3-ի Progress Tracker-ը -->
+     <!-- 1. Progress Bar: Տեղադրվում է Header-ից անմիջապես հետո -->
+<div class="progress-container">
+  <div class="progress-header">
+    <span>Ուսումնառության առաջադիմություն</span>
+    <span id="progress-text">0 / 0 (0%)</span>
+  </div>
+  <div class="progress-bar-bg">
+    <div id="progress-bar-fill" class="progress-bar-fill"></div>
+  </div>
+</div>
+
+<!-- 2. Mark Known Button: Ավելացվում է .card-controls-ի մեջ (Prev և Next կոճակների արանքում) --
 
     <main class="main-content">
-      <!-- Մոդուլ 2: Toolbar (Search/Filter/Shuffle) -->
+      <-- Մոդուլ 2: Toolbar (Search/Filter/Shuffle) -->
       <div class="toolbar-section">
         <div class="search-box">
           <input type="text" id="search-input" placeholder="🔍 Փնտրել բառ (FR / HY)..." class="text-input">
@@ -82,6 +94,9 @@
             ← <kbd class="kbd-sub">←</kbd>
           </button>
           <button id="next-btn" class="btn btn-primary">
+            <button id="mark-known-btn" class="btn btn-success">
+  Նշել որպես իմացված <kbd class="kbd-sub">K</kbd>
+</button>
             <kbd class="kbd-sub">→</kbd> →
           </button>
         </div>
