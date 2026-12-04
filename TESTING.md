@@ -20,10 +20,24 @@
   - Added a message when no vocabulary words are available.
   - Checked HTML element references to ensure correct data display.
 
-## Feature 2: Shuffle & Filter (Member 2)
-* **What was checked:** 
-* **Bugs found:** 
-* **How it was fixed:** 
+## Feature 2: Shuffle & Filter (Karina Poghosyan)
+
+- **What was checked:**
+  - Category and learning status dropdown filters.
+  - Real-time search input for French and Armenian words.
+  - Shuffle button functionality to randomize flashcards.
+  - Card display updates after filtering or shuffling.
+
+- **Bugs found:**
+  - Filtering by learning status could fail if the learned words list was undefined.
+  - Search queries with uppercase letters or extra spaces did not match properly.
+  - Event listeners could cause errors if HTML elements were missing.
+
+- **How it was fixed:**
+  - Added a check to verify the learned words list exists before filtering.
+  - Converted search input to lowercase and trimmed extra spaces.
+  - Added null checks before attaching event listeners to HTML elements.
+  - Implemented the Fisher-Yates shuffle and reset the active card index to zero.
 
 ## Feature 3: Progress Tracker (Member 3)
 * **What was checked:** 

@@ -25,53 +25,66 @@
     <!-- Այստեղ ավելանում է Մոդուլ 3-ի Progress Tracker-ը -->
 
     <main class="main-content">
-      <!-- Այստեղ ավելանում է Մոդուլ 2-ի Toolbar-ը (Search/Filter/Shuffle) -->
-      <<!-- Տեղադրվում է <main class="main-content">-ի ներսում -->
-<section class="card-section">
-  <div class="flashcard-wrapper">
-    <div class="flashcard" id="flashcard">
-      
-      <!-- Դիմացի կողմ (Ֆրանսերեն) -->
-      <div class="card-face card-front">
-        <div class="card-top-bar">
-          <span class="category-tag" id="card-category">Category</span>
+      <!-- Մոդուլ 2: Toolbar (Search/Filter/Shuffle) -->
+      <div class="toolbar-section">
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="🔍 Փնտրել բառ (FR / HY)..." class="text-input">
         </div>
-        <h2 class="word-french" id="card-french">Mot</h2>
-        <span class="phonetic" id="card-phonetic">/phonétique/</span>
-        <div class="flip-hint">
-          <kbd>Space</kbd> կամ Click՝ ապաքողարկելու համար
-        </div>
-      </div>
-
-      <!-- Հակառակ կողմ (Հայերեն թարգմանություն) -->
-      <div class="card-face card-back">
-        <h3 class="word-armenian" id="card-armenian">Թարգմանություն</h3>
-        <div class="example-box">
-          <span class="example-label">Օրինակ նախադասություն՝</span>
-          <p class="example-sentence" id="card-example">« Exemple de phrase »</p>
+        <div class="filter-group">
+          <select id="category-filter" class="select-input">
+            <option value="All">Բոլոր առարկաները</option>
+            <option value="Informatique">Informatique</option>
+            <option value="Mathématiques">Mathématiques</option>
+            <option value="Vocabulaire Académique">Vocabulaire Académique</option>
+          </select>
+          <select id="status-filter" class="select-input">
+            <option value="All">Բոլոր քարտերը</option>
+            <option value="Unlearned">Կրկնելու բառեր</option>
+            <option value="Learned">Սովորած բառեր</option>
+          </select>
+          <button id="shuffle-btn" class="btn btn-icon" title="Խառնել բառերը">
+            🔀 Խառնել
+          </button>
         </div>
       </div>
 
-    </div>
-  </div>
+      <!-- Մոդուլ 1: Flashcard Section -->
+      <section class="card-section">
+        <div class="flashcard-wrapper">
+          <div class="flashcard" id="flashcard">
+            
+            <!-- Դիմացի կողմ (Ֆրանսերեն) -->
+            <div class="card-face card-front">
+              <div class="card-top-bar">
+                <span class="category-tag" id="card-category">Category</span>
+              </div>
+              <h2 class="word-french" id="card-french">Mot</h2>
+              <span class="phonetic" id="card-phonetic">/phonétique/</span>
+              <div class="flip-hint">
+                <kbd>Space</kbd> կամ Click՝ ապաքողարկելու համար
+              </div>
+            </div>
 
-  <div class="card-controls">
-    <button id="prev-btn" class="btn btn-secondary">
-      ← <kbd class="kbd-sub">←</kbd>
-    </button>
-    <button id="next-btn" class="btn btn-primary">
-      <kbd class="kbd-sub">→</kbd> →
-    </button>
-  </div>
-</section>!-- Այստեղ ավելանում է Մոդուլ 1-ի Flashcard Section-ը -->
+            <!-- Հակառակ կողմ (Հայերեն թարգմանություն) -->
+            <div class="card-face card-back">
+              <h3 class="word-armenian" id="card-armenian">Թարգմանություն</h3>
+              <div class="example-box">
+                <span class="example-label">Օրինակ նախադասություն՝</span>
+                <p class="example-sentence" id="card-example">« Exemple de phrase »</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="card-controls">
+          <button id="prev-btn" class="btn btn-secondary">
+            ← <kbd class="kbd-sub">←</kbd>
+          </button>
+          <button id="next-btn" class="btn btn-primary">
+            <kbd class="kbd-sub">→</kbd> →
+          </button>
+        </div>
+      </section>
+
       <!-- Այստեղ ավելանում է Մոդուլ 4-ի Quiz Section-ը -->
-    </main>
-  </div>
-
-  <!-- Script-ների միացում ըստ հերթականության -->
-  <script src="card_display.js"></script>
-  <script src="shuffle_filter.js"></script>
-  <script src="progress_tracker.js"></script>
-  <script src="quiz_score.js"></script>
-</body>
-</html>

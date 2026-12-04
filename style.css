@@ -270,3 +270,52 @@ kbd {
 .btn-secondary:hover {
   background: rgba(255, 255, 255, 0.1);
 }
+
+
+/* Toolbar Module Styles */
+.toolbar-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: var(--panel-bg);
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  backdrop-filter: blur(16px);
+}
+
+.text-input, .select-input {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+  padding: 0.65rem 0.95rem;
+  border-radius: 10px;
+  outline: none;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.text-input:focus, .select-input:focus {
+  border-color: var(--accent-indigo);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.filter-group {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.filter-group .select-input {
+  flex: 1;
+}
+
+.btn-icon {
+  background: rgba(99, 102, 241, 0.15);
+  color: #a5b4fc;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  padding: 0.6rem 1rem;
+}
+
+.btn-icon:hover {
+  background: rgba(99, 102, 241, 0.25);
+}
