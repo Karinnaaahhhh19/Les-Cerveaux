@@ -65,7 +65,23 @@
   - Connected the Progress Tracker to the renderCard() function to update progress automatically when navigating between flashcards.
   - Added keyboard input checks to prevent shortcuts from interfering with typing.
 
-## Feature 4: Quiz Score (Member 4)
-* **What was checked:** 
-* **Bugs found:** 
-* **How it was fixed:**
+## Feature 4: Quiz Score (Manuk Simonyan)
+
+- **What was checked:**
+  - Quiz start button functionality and question rendering.
+  - Multiple-choice options generation and answer validation.
+  - 15-second timer countdown for each question.
+  - Exit button functionality to leave the quiz midway.
+  - Score calculation and quiz completion summary display.
+
+- **Bugs found:**
+  - Timer continued running after exiting the quiz early.
+  - Exiting the quiz did not restore flashcards and toolbar visibility.
+  - Timer reaching zero did not move to the next question automatically.
+  - Leftover audio and streak code caused console errors.
+
+- **How it was fixed:**
+  - Added `clearInterval()` when exiting early or finishing the quiz.
+  - Created `exitQuizMidway()` to restore `.card-section` and `.toolbar-section` visibility.
+  - Added timer expiration handler to auto-advance to the next question.
+  - Removed unused functions to prevent reference errors.
