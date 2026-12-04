@@ -26,7 +26,44 @@
 
     <main class="main-content">
       <!-- Այստեղ ավելանում է Մոդուլ 2-ի Toolbar-ը (Search/Filter/Shuffle) -->
-      <!-- Այստեղ ավելանում է Մոդուլ 1-ի Flashcard Section-ը -->
+      <<!-- Տեղադրվում է <main class="main-content">-ի ներսում -->
+<section class="card-section">
+  <div class="flashcard-wrapper">
+    <div class="flashcard" id="flashcard">
+      
+      <!-- Դիմացի կողմ (Ֆրանսերեն) -->
+      <div class="card-face card-front">
+        <div class="card-top-bar">
+          <span class="category-tag" id="card-category">Category</span>
+        </div>
+        <h2 class="word-french" id="card-french">Mot</h2>
+        <span class="phonetic" id="card-phonetic">/phonétique/</span>
+        <div class="flip-hint">
+          <kbd>Space</kbd> կամ Click՝ ապաքողարկելու համար
+        </div>
+      </div>
+
+      <!-- Հակառակ կողմ (Հայերեն թարգմանություն) -->
+      <div class="card-face card-back">
+        <h3 class="word-armenian" id="card-armenian">Թարգմանություն</h3>
+        <div class="example-box">
+          <span class="example-label">Օրինակ նախադասություն՝</span>
+          <p class="example-sentence" id="card-example">« Exemple de phrase »</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="card-controls">
+    <button id="prev-btn" class="btn btn-secondary">
+      ← <kbd class="kbd-sub">←</kbd>
+    </button>
+    <button id="next-btn" class="btn btn-primary">
+      <kbd class="kbd-sub">→</kbd> →
+    </button>
+  </div>
+</section>!-- Այստեղ ավելանում է Մոդուլ 1-ի Flashcard Section-ը -->
       <!-- Այստեղ ավելանում է Մոդուլ 4-ի Quiz Section-ը -->
     </main>
   </div>

@@ -6,7 +6,7 @@
 French Flashcards is a web application designed for UFAR students to practice French vocabulary.
 
 ## Team & Features
-* **Member 1 (Անուն):** Card Flipping (`card_display.js`)
+* **Member 1 (Melanie Sargsyan):** Card Flipping (`card_display.js`)
 * **Member 2 (Անուն):** Shuffle & Filter (`shuffle_filter.js`)
 * **Member 3 (Անուն):** Progress Tracker (`progress_tracker.js`)
 * **Member 4 (Անուն):** Quiz Score (`quiz_score.js`)
