@@ -26,12 +26,14 @@
   - Add real-time search functionality for both French and Armenian words.
   - Implement a shuffle button to randomize the current vocabulary list.
   - Update the flashcard display and reset the index when filters or shuffle are used.
+  - Assist in creating and fixing YAML syntax for automated checks in .github/workflows/check.yml.
 
 - **What Had to Be Corrected:**
   - Fixed filtering errors when the learned words list was undefined.
   - Made the search input ignore uppercase letters and extra spaces.
   - Added checks to prevent errors if HTML filter or shuffle elements are missing.
   - Improved the shuffle function to randomize cards evenly and reset to the first card.
+  - Fixed YAML indentation and step structure in check.yml to pass GitHub Actions automated checks.
 
 ## Lilit Bektashyan: Progress Tracker (`progress_tracker.js`)
 
