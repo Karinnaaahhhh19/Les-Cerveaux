@@ -22,14 +22,14 @@ steps:
 
   - name: Run Unified Check
     run: |
-      echo "=== 1. Ֆայլերի առկայության ստուգում ==="
+      echo "=== 1. Checking for the existence of files ==="
       files=("index.html" "style.css" "card_display.js" "shuffle_filter.js" "progress_tracker.js" "quiz_score.js" "README.md")
       for file in "${files[@]}"; do
         if [ ! -f "$file" ]; then
           echo "The file doesn't exist: $file"
           exit 1
         fi
-        echo "✓ Առկա է: $file"
+        echo "✓ Available: $file"
       done
 
       echo "=== 2. JavaScript- check of syntax ==="
