@@ -1,16 +1,13 @@
 name: Project Quality Check
-
 on:
-push:
-branches: [ main, master ]
-pull_request:
-branches: [ main, master ]
-
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
 jobs:
-check-all:
-name: Run All Project Checks
-runs-on: ubuntu-latest
-
+  check-all:
+    name: Run All Project Checks
+    runs-on: ubuntu-latest
 steps:
   - name: Checkout Repository
     uses: actions/checkout@v4
@@ -22,23 +19,24 @@ steps:
 
   - name: Run Unified Check
     run: |
-      echo "=== 1. Ֆայլերի առկայության ստուգում ==="
+      echo "=== 1. Checking Required Files ==="
       files=("index.html" "style.css" "card_display.js" "shuffle_filter.js" "progress_tracker.js" "quiz_score.js" "README.md")
       for file in "${files[@]}"; do
         if [ ! -f "$file" ]; then
-          echo "The file doesn't exist: $file"
+          echo "Error: Required file missing -> $file"
           exit 1
         fi
-        echo "✓ Առկա է: $file"
+        echo "✓ Found: $file"
       done
 
-      echo "=== 2. JavaScript- check of syntax ==="
+      echo "=== 2. JavaScript Syntax Check ==="
       node --check card_display.js
       node --check shuffle_filter.js
       node --check progress_tracker.js
       node --check quiz_score.js
-      echo "✓ JS The syntax of the files are correct:"
+      echo "✓ JavaScript syntax check passed."
 
-      echo "=== 3. HTML's code review ==="
+      echo "=== 3. HTML Code Review ==="
       npx htmlhint index.html
-      echo "All checks were successfully completed:"
+
+      echo "=== All checks completed successfully! ==="
