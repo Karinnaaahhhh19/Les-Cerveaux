@@ -1,42 +1,45 @@
 name: Project Quality Check
+
 on:
   push:
     branches: [ main, master ]
   pull_request:
     branches: [ main, master ]
+
 jobs:
   check-all:
     name: Run All Project Checks
     runs-on: ubuntu-latest
-steps:
-  - name: Checkout Repository
-    uses: actions/checkout@v4
 
-  - name: Setup Node.js Environment
-    uses: actions/setup-node@v4
-    with:
-      node-version: '20'
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
 
-  - name: Run Unified Check
-    run: |
-      echo "=== 1. Checking Required Files ==="
-      files=("index.html" "style.css" "card_display.js" "shuffle_filter.js" "progress_tracker.js" "quiz_score.js" "README.md")
-      for file in "${files[@]}"; do
-        if [ ! -f "$file" ]; then
-          echo "Error: Required file missing -> $file"
-          exit 1
-        fi
-        echo "✓ Found: $file"
-      done
+      - name: Setup Node.js Environment
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
 
-      echo "=== 2. JavaScript Syntax Check ==="
-      node --check card_display.js
-      node --check shuffle_filter.js
-      node --check progress_tracker.js
-      node --check quiz_score.js
-      echo "✓ JavaScript syntax check passed."
+      - name: Run Unified Check
+        run: |
+          echo "=== 1. Checking Required Files ==="
+          files=("index.html" "style.css" "card_display.js" "shuffle_filter.js" "progress_tracker.js" "quiz_score.js" "README.md")
+          for file in "${files[@]}"; do
+            if [ ! -f "$file" ]; then
+              echo "Error: Required file missing -> $file"
+              exit 1
+            fi
+            echo "✓ Found: $file"
+          done
 
-      echo "=== 3. HTML Code Review ==="
-      npx htmlhint index.html
+          echo "=== 2. JavaScript Syntax Check ==="
+          node --check card_display.js
+          node --check shuffle_filter.js
+          node --check progress_tracker.js
+          node --check quiz_score.js
+          echo "✓ JavaScript syntax check passed."
 
-      echo "=== All checks completed successfully! ==="
+          echo "=== 3. HTML Code Review ==="
+          npx htmlhint index.html
+
+          echo "=== All checks completed successfully! ==="
